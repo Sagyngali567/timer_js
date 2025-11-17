@@ -1,0 +1,78 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.countdown-container {
+    text-align: center;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.countdown-container h1 {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    color: #007bff;
+}
+
+.timer {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.timer-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: #e9ecef;
+    border-radius: 8px;
+    min-width: 80px;
+}
+
+.timer-value {
+    font-size: 3em;
+    font-weight: bold;
+    color: #343a40;
+    line-height: 1;
+}
+
+.timer-label {
+    font-size: 0.8em;
+    color: #6c757d;
+    text-transform: uppercase;
+    margin-top: 5px;
+}
+
+.timer-separator {
+    font-size: 3em;
+    font-weight: 300;
+    color: #adb5bd;
+    align-self: center;
+    line-height: 1;
+}
+
+@media (max-width: 600px) {
+    .timer {
+        gap: 8px;
+    }
+    .timer-item {
+        min-width: 60px;
+        padding: 8px 10px;
+    }
+    .timer-value {
+        font-size: 2em;
+    }
+    .timer-separator {
+        font-size: 2em;
+    }
+}
